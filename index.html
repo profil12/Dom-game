@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Выживание склада: Аркада ресурсов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-wrapper" id="gameApp">
+    <!-- панель ресурсов -->
+    <div class="resources-panel" id="resourcesPanel">
+        <div class="resource" id="foodBox">
+            <span>🍞</span> <span class="resource-value" id="foodValue">100</span>
+        </div>
+        <div class="resource" id="waterBox">
+            <span>💧</span> <span class="resource-value" id="waterValue">100</span>
+        </div>
+        <div class="resource" id="moneyBox">
+            <span>💰</span> <span class="resource-value" id="moneyValue">50</span>
+        </div>
+    </div>
+
+    <!-- кнопки управления -->
+    <div class="actions">
+        <button class="action-btn" id="arcadeBtn">🎮 Пойти в аркаду</button>
+        <button class="action-btn" id="buyFoodBtn">🍞 Купить еду (-10💰 +20🍞)</button>
+        <button class="action-btn" id="buyWaterBtn">💧 Купить воду (-10💰 +20💧)</button>
+    </div>
+
+    <!-- статус игры / события -->
+    <div style="text-align:center; margin-top: 8px; font-size:0.9rem; color:#7fcdff" id="gameStatusMsg">
+        🔥 Каждые 10 сек -2 еды/воды. Накопи 500💰 для победы!
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
